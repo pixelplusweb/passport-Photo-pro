@@ -288,7 +288,7 @@ const App = () => {
         setProgress(10);
 
         try {
-            const ai = new GoogleGenAI({ apiKey: process.env.API_KEY! });
+            const ai = new GoogleGenAI({ apiKey: process.env.66618b6e-c786-4f4e-8ef8-cf1b9dfb19c7 });
             setProgress(20);
             
             const toBase64 = (file: File) => new Promise<string>((resolve, reject) => {
